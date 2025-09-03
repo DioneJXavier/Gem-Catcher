@@ -1,0 +1,64 @@
+[gd_scene load_steps=8 format=3 uid="uid://dc3l37cswmv0p"]
+
+[ext_resource type="Script" uid="uid://70k7l7kgav7g" path="res://GameManager.cs" id="1_b56jl"]
+[ext_resource type="Texture2D" uid="uid://y3hh3xn1lcr" path="res://Sprites/GameBg.png" id="1_nfj5t"]
+[ext_resource type="AudioStream" uid="uid://b8ejb241mrsvg" path="res://Sounds/spell1_0.wav" id="3_22hco"]
+[ext_resource type="PackedScene" uid="uid://oxrc5ehfe5a2" path="res://paddle/Paddle.tscn" id="3_i812h"]
+[ext_resource type="PackedScene" uid="uid://qfkfiwcbeucl" path="res://Gem/Gem.tscn" id="4_58kua"]
+[ext_resource type="AudioStream" uid="uid://m6rwdb8bn5li" path="res://Sounds/bgm_action_5.mp3" id="5_nopgj"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_i812h"]
+
+[node name="GameManager" type="Node2D" node_paths=PackedStringArray("music", "effects", "timerSpawn")]
+script = ExtResource("1_b56jl")
+GEM_PACKED = ExtResource("4_58kua")
+music = NodePath("Music")
+effects = NodePath("AudioStreamPlayer2D")
+timerSpawn = NodePath("Timer")
+
+[node name="GameBg" type="Sprite2D" parent="."]
+position = Vector2(578.75, 321)
+scale = Vector2(0.600781, 0.601852)
+texture = ExtResource("1_nfj5t")
+
+[node name="Paddle" parent="." instance=ExtResource("3_i812h")]
+position = Vector2(558, 496)
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(578, 322)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="PanelContainer" type="PanelContainer" parent="CanvasLayer"]
+offset_right = 69.0
+offset_bottom = 55.0
+theme_override_styles/panel = SubResource("StyleBoxEmpty_i812h")
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/PanelContainer"]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="Money" type="Label" parent="CanvasLayer/PanelContainer/MarginContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.92, 0.0870933, 0.0276, 1)
+theme_override_colors/font_shadow_color = Color(0.0738, 0.757817, 0.82, 1)
+theme_override_font_sizes/font_size = 36
+text = "0000"
+
+[node name="Timer" type="Timer" parent="."]
+wait_time = 2.0
+autostart = true
+
+[node name="Music" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("5_nopgj")
+autoplay = true
+parameters/looping = true
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("3_22hco")

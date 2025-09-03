@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://oxrc5ehfe5a2"]
+
+[ext_resource type="Script" uid="uid://b8xkywusv7b85" path="res://paddle/Paddle.cs" id="1_t4sdb"]
+[ext_resource type="Texture2D" uid="uid://cpg8y1rx67bh7" path="res://Sprites/paddleBlu.png" id="2_l30j7"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_6vb5h"]
+radius = 12.0
+height = 106.0
+
+[node name="Paddle" type="Area2D"]
+script = ExtResource("1_t4sdb")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+rotation = 1.5708
+shape = SubResource("CapsuleShape2D_6vb5h")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_l30j7")

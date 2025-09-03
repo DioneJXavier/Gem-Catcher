@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://qfkfiwcbeucl"]
+
+[ext_resource type="Script" uid="uid://de1vpnse45uf2" path="res://Gem/Gem.cs" id="1_c86j8"]
+[ext_resource type="Texture2D" uid="uid://c3nwhbq3rpj56" path="res://Sprites/element_red_diamond.png" id="1_t8rgd"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ufx6c"]
+radius = 22.0227
+
+[node name="Gem" type="Area2D"]
+script = ExtResource("1_c86j8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_ufx6c")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_t8rgd")

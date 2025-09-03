@@ -1,0 +1,17 @@
+C:\Users\Dione\Documents\collector\.godot\mono\temp\bin\Debug\Collector.deps.json
+C:\Users\Dione\Documents\collector\.godot\mono\temp\bin\Debug\Collector.runtimeconfig.json
+C:\Users\Dione\Documents\collector\.godot\mono\temp\bin\Debug\Collector.dll
+C:\Users\Dione\Documents\collector\.godot\mono\temp\bin\Debug\Collector.pdb
+C:\Users\Dione\Documents\collector\.godot\mono\temp\bin\Debug\GodotSharp.dll
+C:\Users\Dione\Documents\collector\.godot\mono\temp\bin\Debug\GodotSharpEditor.dll
+C:\Users\Dione\Documents\collector\.godot\mono\temp\obj\Debug\Collector.csproj.AssemblyReference.cache
+C:\Users\Dione\Documents\collector\.godot\mono\temp\obj\Debug\Collector.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dione\Documents\collector\.godot\mono\temp\obj\Debug\Collector.AssemblyInfoInputs.cache
+C:\Users\Dione\Documents\collector\.godot\mono\temp\obj\Debug\Collector.AssemblyInfo.cs
+C:\Users\Dione\Documents\collector\.godot\mono\temp\obj\Debug\Collector.csproj.CoreCompileInputs.cache
+C:\Users\Dione\Documents\collector\.godot\mono\temp\obj\Debug\Collector.csproj.Up2Date
+C:\Users\Dione\Documents\collector\.godot\mono\temp\obj\Debug\Collector.dll
+C:\Users\Dione\Documents\collector\.godot\mono\temp\obj\Debug\refint\Collector.dll
+C:\Users\Dione\Documents\collector\.godot\mono\temp\obj\Debug\Collector.pdb
+C:\Users\Dione\Documents\collector\.godot\mono\temp\obj\Debug\Collector.genruntimeconfig.cache
+C:\Users\Dione\Documents\collector\.godot\mono\temp\obj\Debug\ref\Collector.dll
